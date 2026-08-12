@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hybridsfm"
+version = "0.1.0"
+description = "A learning-oriented bridge from classical SfM to 3D Gaussian Splatting"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Pengziyang"}]
+dependencies = [
+  "numpy",
+  "scipy",
+  "opencv-python",
+  "matplotlib",
+  "PyYAML",
+  "pycolmap",
+]
+
+[tool.setuptools.packages.find]
+include = ["hybridsfm*"]

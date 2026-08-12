@@ -1,0 +1,25 @@
+experiment_name: sift_lightglue
+feature_type: sift
+matcher_type: lightglue
+output_dir: runs/incremental_semper/sift_lightglue
+device: auto
+
+max_num_keypoints: 5000
+lightglue_filter_threshold: 0.1
+lightglue_depth_confidence: 0.95
+lightglue_width_confidence: 0.99
+
+essential_threshold_px: 1.5
+pnp_threshold_px: 3.0
+max_reprojection_error_px: 3.0
+min_parallax_deg: 1.0
+min_initial_points: 30
+max_initial_pair_candidates: 10
+min_pnp_correspondences: 12
+min_pnp_inliers: 10
+min_pnp_inlier_ratio: 0.25
+
+pair_window: 0
+ba_interval: 1
+ba_max_evaluations: 200
+seed: 0

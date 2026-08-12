@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+
+# Downloaded data, models, and generated reconstructions
+data/*
+!data/.gitkeep
+!data/classical_baseline/
+!data/classical_baseline/box.png
+!data/classical_baseline/box_in_scene.png
+runs/*
+!runs/.gitkeep
+checkpoints/
+outputs/
+*.db
+*.npz
+*.ply
+*.log
+
+# Third-party repositories and compiled CUDA extensions
+external/LightGlue/
+external/gaussian-splatting/
+external/*/build/
+external/**/*.so

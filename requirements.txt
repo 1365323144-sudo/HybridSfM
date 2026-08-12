@@ -1,0 +1,11 @@
+# Install a CUDA-compatible PyTorch build separately: https://pytorch.org/
+numpy
+scipy
+opencv-python
+matplotlib
+PyYAML
+pycolmap
+plyfile
+tqdm
+joblib
+lpips
