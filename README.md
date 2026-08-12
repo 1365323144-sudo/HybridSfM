@@ -23,6 +23,33 @@ Calibrated images
 
 The sparse SfM PLY contains triangulated 3D points and colors. The final 3DGS PLY is a different representation: each vertex stores a Gaussian center, anisotropic scale, rotation, opacity, and spherical-harmonic appearance coefficients.
 
+## Results Gallery
+
+The images below are exported from the project's own runs. They are kept small
+enough for a repository page; full-resolution outputs remain local under `runs/`.
+
+### Feature Matching
+
+SIFT tentative matches after geometric verification on the Rathaus sequence:
+
+![Verified SIFT matches](assets/results/sift_geometry_matches.jpg)
+
+### Sparse Reconstruction
+
+The same SIFT feature and matching front end passed to the educational Mini-SfM
+mapper and to COLMAP:
+
+| Mini-SfM | COLMAP |
+| --- | --- |
+| ![Mini-SfM sparse reconstruction](assets/results/mini_sfm_sparse.jpg) | ![COLMAP sparse reconstruction](assets/results/colmap_sparse.jpg) |
+
+### 3D Gaussian Splatting
+
+Vanilla 3DGS results on the four selected Mip-NeRF 360 scenes. Each pair shows
+the rendered test view on the left and the reference image on the right.
+
+![Mip-NeRF 360 3DGS results](assets/results/mipnerf360_3dgs_gallery.jpg)
+
 ## What Is Implemented Here
 
 | Area | Components |
